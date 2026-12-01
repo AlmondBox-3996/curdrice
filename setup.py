@@ -5,7 +5,7 @@ with open("README.md", encoding="utf-8") as r:
 
 setup(
     name = 'curdrice-v2',
-    version = '0.1',
+    version = '0.1.1',
     description = 'A CLI tool for automating machine learning classification and regression workflows',
     long_description_content_type = "text/markdown",
     long_description = Long_desc,
